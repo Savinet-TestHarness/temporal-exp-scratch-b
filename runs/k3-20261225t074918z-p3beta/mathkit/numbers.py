@@ -7,3 +7,12 @@ def mean(values):
     if not values:
         raise ValueError("mean of empty sequence")
     return sum(values) / len(values)
+
+
+def variance(values):
+    """Population variance of a non-empty sequence."""
+    values = list(values)
+    if not values:
+        raise ValueError("variance of empty sequence")
+    m = mean(values)
+    return sum((x - m) ** 2 for x in values) / len(values)
