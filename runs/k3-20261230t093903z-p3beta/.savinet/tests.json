@@ -1,0 +1,8 @@
+{
+  "selected": {
+    "mathkit/strings.py": "python3 -m unittest -q tests.test_strings",
+    "mathkit/numbers.py": "python3 -m unittest -q tests.test_numbers",
+    "mathkit/report.py": "python3 -m unittest -q tests.test_report"
+  },
+  "full": "python3 -m unittest discover -q -s tests -t ."
+}
